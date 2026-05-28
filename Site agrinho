@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pt-BR" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agro Forte</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&amp;family=Source+Sans+3:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    .font-heading { font-family: 'Playfair Display', serif; }
+    .font-body { font-family: 'Source Sans 3', sans-serif; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-up { animation: fadeUp 0.8s ease forwards; }
+    .delay-1 { animation-delay: 0.2s; opacity: 0; }
+    .delay-2 { animation-delay: 0.4s; opacity: 0; }
+    .delay-3 { animation-delay: 0.6s; opacity: 0; }
+    .hero-bg {
+      background: linear-gradient(135deg, #1a3a2a 0%, #2d5016 40%, #4a7c23 70%, #1a3a2a 100%);
+    }
+    .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .card-hover:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ <script src="/_sdk/telemetry_sdk.js"></script></head>
+ <body class="h-full font-body bg-[#f7f4ed]">
+  <div id="app" class="w-full h-full overflow-auto"><!-- Hero -->
+   <section class="hero-bg w-full relative overflow-hidden" style="min-height: 70%;">
+    <div class="absolute inset-0 opacity-10">
+     <svg width="100%" height="100%">
+      <pattern id="p" width="60" height="60" patternunits="userSpaceOnUse">
+       <circle cx="30" cy="30" r="1.5" fill="#fff" />
+      </pattern><rect width="100%" height="100%" fill="url(#p)" />
+     </svg>
+    </div>
+    <div class="relative z-10 flex flex-col items-center justify-center text-center px-6 py-20" style="min-height: 70%;">
+     <div class="animate-fade-up">
+      <div class="flex items-center gap-3 mb-6 justify-center"><i data-lucide="leaf" class="w-10 h-10 text-[#a8d45f]"></i> <i data-lucide="wheat" class="w-10 h-10 text-[#e8c94a]"></i>
+      </div>
+      <h1 id="hero-title" class="font-heading text-5xl md:text-7xl text-white mb-4">Agro Forte</h1>
+      <p id="hero-subtitle" class="text-xl md:text-2xl text-[#c8e6a0] max-w-2xl font-light">Futuro sustentável: equilíbrio entre produção e meio ambiente</p>
+     </div>
+     <div class="mt-12 animate-fade-up delay-1"><a href="#conteudo" class="inline-flex items-center gap-2 bg-[#a8d45f] text-[#1a3a2a] font-semibold px-8 py-3 rounded-full hover:bg-[#c8e94f] transition-colors"> Explorar <i data-lucide="chevron-down" class="w-5 h-5"></i> </a>
+     </div>
+    </div>
+   </section><!-- Content -->
+   <section id="conteudo" class="w-full max-w-6xl mx-auto px-6 py-20">
+    <div class="grid md:grid-cols-3 gap-8"><!-- Card 1 -->
+     <div class="card-hover bg-white rounded-2xl p-8 shadow-md animate-fade-up delay-1">
+      <div class="w-14 h-14 rounded-xl bg-[#2d5016] flex items-center justify-center mb-5"><i data-lucide="tractor" class="w-7 h-7 text-[#a8d45f]"></i>
+      </div>
+      <h3 id="section1-title" class="font-heading text-2xl text-[#1a3a2a] mb-3">Produção Inteligente</h3>
+      <p class="text-[#4a5e3a] leading-relaxed">Tecnologias de precisão que aumentam a produtividade sem expandir fronteiras agrícolas, garantindo alimentos para uma população crescente.</p>
+     </div><!-- Card 2 -->
+     <div class="card-hover bg-white rounded-2xl p-8 shadow-md animate-fade-up delay-2">
+      <div class="w-14 h-14 rounded-xl bg-[#2d5016] flex items-center justify-center mb-5"><i data-lucide="trees" class="w-7 h-7 text-[#a8d45f]"></i>
+      </div>
+      <h3 id="section2-title" class="font-heading text-2xl text-[#1a3a2a] mb-3">Sustentabilidade Real</h3>
+      <p class="text-[#4a5e3a] leading-relaxed">Preservação de biomas, recuperação de áreas degradadas e práticas regenerativas que devolvem vida ao solo e aos ecossistemas.</p>
+     </div><!-- Card 3 -->
+     <div class="card-hover bg-white rounded-2xl p-8 shadow-md animate-fade-up delay-3">
+      <div class="w-14 h-14 rounded-xl bg-[#2d5016] flex items-center justify-center mb-5"><i data-lucide="scale" class="w-7 h-7 text-[#a8d45f]"></i>
+      </div>
+      <h3 id="section3-title" class="font-heading text-2xl text-[#1a3a2a] mb-3">Equilíbrio Possível</h3>
+      <p class="text-[#4a5e3a] leading-relaxed">A integração lavoura-pecuária-floresta prova que produzir e conservar podem caminhar juntos, gerando renda e biodiversidade.</p>
+     </div>
+    </div>
+   </section><!-- Stats -->
+   <section class="w-full bg-[#1a3a2a] py-16 px-6">
+    <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+     <div>
+      <p class="text-3xl md:text-4xl font-heading text-[#a8d45f]">30%</p>
+      <p class="text-[#c8e6a0] text-sm mt-2">Redução no uso de água</p>
+     </div>
+     <div>
+      <p class="text-3xl md:text-4xl font-heading text-[#a8d45f]">15M</p>
+      <p class="text-[#c8e6a0] text-sm mt-2">Hectares preservados</p>
+     </div>
+     <div>
+      <p class="text-3xl md:text-4xl font-heading text-[#a8d45f]">2x</p>
+      <p class="text-[#c8e6a0] text-sm mt-2">Produtividade por área</p>
+     </div>
+     <div>
+      <p class="text-3xl md:text-4xl font-heading text-[#a8d45f]">40%</p>
+      <p class="text-[#c8e6a0] text-sm mt-2">Menos emissões de CO₂</p>
+     </div>
+    </div>
+   </section><!-- Quote -->
+   <section class="w-full max-w-4xl mx-auto px-6 py-20 text-center"><i data-lucide="quote" class="w-10 h-10 text-[#a8d45f] mx-auto mb-6"></i>
+    <blockquote class="font-heading text-2xl md:text-3xl text-[#1a3a2a] leading-snug">
+     "O agro do futuro não escolhe entre produzir e preservar — ele faz os dois ao mesmo tempo."
+    </blockquote>
+    <p class="mt-6 text-[#4a5e3a]">— Visão do agronegócio sustentável brasileiro</p>
+   </section><!-- Footer -->
+   <footer class="w-full bg-[#2d5016] py-8 px-6 text-center">
+    <div class="flex items-center justify-center gap-2 mb-3"><i data-lucide="sprout" class="w-5 h-5 text-[#a8d45f]"></i> <span class="font-heading text-lg text-white">Agro Forte</span>
+    </div>
+    <p class="text-[#c8e6a0] text-sm">Produção e natureza em harmonia</p>
+   </footer>
+  </div>
+  <script>
+    const defaultConfig = {
+      hero_title: "Agro Forte",
+      hero_subtitle: "Futuro sustentável: equilíbrio entre produção e meio ambiente",
+      section1_title: "Produção Inteligente",
+      section2_title: "Sustentabilidade Real",
+      section3_title: "Equilíbrio Possível",
+      background_color: "#f7f4ed",
+      surface_color: "#ffffff",
+      text_color: "#1a3a2a",
+      primary_action_color: "#a8d45f",
+      secondary_action_color: "#2d5016",
+      font_family: "Playfair Display",
+      font_size: 16
+    };
+
+    function applyConfig(config) {
+      document.getElementById('hero-title').textContent = config.hero_title || defaultConfig.hero_title;
+      document.getElementById('hero-subtitle').textContent = config.hero_subtitle || defaultConfig.hero_subtitle;
+      document.getElementById('section1-title').textContent = config.section1_title || defaultConfig.section1_title;
+      document.getElementById('section2-title').textContent = config.section2_title || defaultConfig.section2_title;
+      document.getElementById('section3-title').textContent = config.section3_title || defaultConfig.section3_title;
+
+      const bg = config.background_color || defaultConfig.background_color;
+      const text = config.text_color || defaultConfig.text_color;
+      const primary = config.primary_action_color || defaultConfig.primary_action_color;
+      const font = config.font_family || defaultConfig.font_family;
+      const size = config.font_size || defaultConfig.font_size;
+
+      document.body.style.backgroundColor = bg;
+      document.querySelectorAll('.font-heading').forEach(el => {
+        el.style.fontFamily = `${font}, serif`;
+      });
+      document.querySelectorAll('h1, h3, blockquote').forEach(el => {
+        el.style.color = text;
+      });
+      document.querySelectorAll('.text-\\[\\#a8d45f\\]').forEach(el => {
+        el.style.color = primary;
+      });
+      document.body.style.fontSize = `${size}px`;
+    }
+
+    window.elementSdk.init({
+      defaultConfig,
+      onConfigChange: async (config) => { applyConfig(config); },
+      mapToCapabilities: (config) => ({
+        recolorables: [
+          { get: () => config.background_color || defaultConfig.background_color, set: (v) => { config.background_color = v; window.elementSdk.setConfig({ background_color: v }); } },
+          { get: () => config.surface_color || defaultConfig.surface_color, set: (v) => { config.surface_color = v; window.elementSdk.setConfig({ surface_color: v }); } },
+          { get: () => config.text_color || defaultConfig.text_color, set: (v) => { config.text_color = v; window.elementSdk.setConfig({ text_color: v }); } },
+          { get: () => config.primary_action_color || defaultConfig.primary_action_color, set: (v) => { config.primary_action_color = v; window.elementSdk.setConfig({ primary_action_color: v }); } },
+          { get: () => config.secondary_action_color || defaultConfig.secondary_action_color, set: (v) => { config.secondary_action_color = v; window.elementSdk.setConfig({ secondary_action_color: v }); } }
+        ],
+        borderables: [],
+        fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (v) => { config.font_family = v; window.elementSdk.setConfig({ font_family: v }); } },
+        fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (v) => { config.font_size = v; window.elementSdk.setConfig({ font_size: v }); } }
+      }),
+      mapToEditPanelValues: (config) => new Map([
+        ["hero_title", config.hero_title || defaultConfig.hero_title],
+        ["hero_subtitle", config.hero_subtitle || defaultConfig.hero_subtitle],
+        ["section1_title", config.section1_title || defaultConfig.section1_title],
+        ["section2_title", config.section2_title || defaultConfig.section2_title],
+        ["section3_title", config.section3_title || defaultConfig.section3_title]
+      ])
+    });
+
+    lucide.createIcons();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a02cac595c11d4ad',t:'MTc3OTk2NTE2Mg=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
